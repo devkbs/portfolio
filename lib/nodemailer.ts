@@ -7,7 +7,7 @@ export async function sendEmail(
   email: string,
   message: string,
   title: string,
-  file: string,
+  file?: string,
 ) {
   try {
     // console.log(username, title, message, file, email);
@@ -38,7 +38,7 @@ export async function sendEmail(
         <p>내용: ${message}</p>
         <p>From: ${email}</p>
       `,
-      attachments: [{ path: file }],
+      attachments: file ? [{ path: file }] : [],
     };
 
     await transport.sendMail(mailOptions); // 이메일 전송
