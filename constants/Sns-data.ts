@@ -1,7 +1,7 @@
 export const sns = [
   {
     title: 'Github',
-    link: 'https://github.com/WebKBS',
+    link: 'https://github.com/devkbs',
     icon: '/icons/github.svg',
     iconBlack: '/icons/github-black.svg',
   },
