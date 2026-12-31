@@ -1,14 +1,10 @@
 "use client";
 import sendLottie from "@/lib/lottie/send.json";
-import Lottie from "lottie-react";
+import { Lottie } from "lottie-react";
 
 const SendLottie = () => {
   return (
-    <Lottie
-      className="w-full max-w-xs"
-      animationData={sendLottie}
-      loop={true}
-    />
+    <Lottie className="w-full max-w-xs" src={sendLottie} autoplay loop />
   );
 };
 

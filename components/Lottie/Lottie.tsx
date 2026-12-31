@@ -1,5 +1,5 @@
 "use client";
-import Lottie from "lottie-react";
+import { Lottie } from "lottie-react";
 import { useEffect, useState } from "react";
 import { Skeleton } from "../ui/skeleton";
 
@@ -42,9 +42,10 @@ const LottieComp = () => {
     return <Skeleton className={`${styles} h-64 rounded-full md:h-96`} />;
 
   return (
-    <>
-      <Lottie className={styles} animationData={animationData} loop={true} />
-    </>
+    // lottie-react의 기본 너비(100%)가 Tailwind 클래스보다 우선해서 크기는 바깥에서 정한다
+    <div className={styles}>
+      <Lottie src={animationData} autoplay loop />
+    </div>
   );
 };
 
