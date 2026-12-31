@@ -11,7 +11,8 @@ export const weatherData = async () => {
 
     return await res.json();
   } catch (error) {
+    // 날씨는 부가 정보라, 실패해도 페이지와 빌드가 멈추지 않게 한다
     console.error("날씨 fetch error: ", error);
-    throw error;
+    return null;
   }
 };

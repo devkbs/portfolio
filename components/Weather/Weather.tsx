@@ -2,6 +2,7 @@ import { weatherData } from "@/service/weather.service";
 
 const Weather = async () => {
   const weatherResponse = await weatherData();
+  if (!weatherResponse) return null;
 
   let weatherIcon: string;
   if (
